@@ -179,4 +179,34 @@
 </script>
 
 </body>
-</html>
+</html> 
+
+<script>
+  // Abre o popup automaticamente se for celular
+  function autoOpenOnMobile() {
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    if (isMobile) {
+      document.getElementById('popup-container').style.display = 'flex';
+    }
+  }
+
+  // Roda quando a página carrega
+  window.addEventListener('load', autoOpenOnMobile);
+
+  // Botão flutuante abre/fecha
+  document.getElementById('floating-button').addEventListener('click', () => {
+    const popup = document.getElementById('popup-container');
+    popup.style.display = popup.style.display === 'flex' ? 'none' : 'flex';
+  });
+
+  // Copiar com alerta amigável
+  document.querySelectorAll('.btn-copy').forEach(btn => {
+    btn.addEventListener('click', function () {
+      const text = this.closest('.translation-group').querySelector('.hanzi-trad').innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert('✅ Copiado!\n\n' + text + '\n\nAgora mostre ao seu filho!');
+      });
+    });
+  });
+</script>
+
