@@ -1,0 +1,23 @@
+{
+  "name": "BR文 - Tradutor Mandarim",
+  "short_name": "BR文",
+  "description": "Tradutor inteligente PT ↔ ZH-TW/ZH-CN com flashcards e modo criança",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f9",
+  "theme_color": "#ff7b54",
+  "orientation": "portrait",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
